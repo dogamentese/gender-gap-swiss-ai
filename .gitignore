@@ -1,0 +1,17 @@
+# raw OpenAlex pages: too big for git, handed in as a .zip at the end
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# secrets (the OpenAlex key lives in an environment variable, never in a file here)
+.env
+
+# Mac and editors
+.DS_Store
+.vscode/
+.idea/

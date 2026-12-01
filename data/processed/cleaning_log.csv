@@ -1,0 +1,9 @@
+step,count
+downloaded,17574
+after removing duplicates,17574
+after removing papers with >30 authors,17471
+"authorships removed (no author id, listed twice, or not a person)",3647
+authors,28074
+Swiss authors,11274
+edges (author pair per year),149824
+Swiss-only edges,42935

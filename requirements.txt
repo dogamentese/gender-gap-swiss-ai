@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+gender-guesser
+global-gender-predictor
+networkx
+scipy
+powerlaw
+statsmodels
+python-igraph
+matplotlib
