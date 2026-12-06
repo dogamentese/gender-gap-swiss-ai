@@ -1,0 +1,1056 @@
+author_id,forced_gender,confidence,reason
+A5060427576,man,high,Known researcher (Boi Faltings)
+A5002316432,man,high,Known researcher (Mrinmaya Sachan)
+A5004750246,man,high,Known researcher (Ce Zhang)
+A5078295184,woman,high,Known researcher (Inti Zlobec)
+A5016724158,woman,high,Known researcher (Zhijing Jin)
+A5071683073,woman,high,Known researcher (Niao He)
+A5078838951,man,high,Known researcher (Dengxin Dai)
+A5100719271,man,medium,ETH vision researcher Wen Li
+A5026569995,man,medium,"Sai, usually male"
+A5102730412,man,medium,Known researcher (Yuyi Wang)
+A5053821067,woman,high,Known researcher (Shih-Chii Liu)
+A5102918834,man,medium,Known researcher (Jiawei Jiang)
+A5026625771,man,high,web check: UM news article uses his
+A5074508950,man,medium,Known researcher (Wangchunshu Zhou)
+A5113207856,man,low,web check: not found
+A5101579932,man,high,Known researcher (Xiaowen Dong)
+A5080162701,man,medium,"Deepu, usually male"
+A5068810492,woman,low,"Hui often female, Chinese"
+A5025137507,man,low,web check: not found
+A5067487326,man,high,Known researcher (Fisher Yu)
+A5065571234,man,medium,"Sree, usually male"
+A5066080136,woman,low,"Meng, weak female cue"
+A5029123550,man,medium,Known researcher (Jie Yang)
+A5100384516,man,medium,Known researcher (Yuhua Chen)
+A5036113046,man,medium,"Jie, usually male"
+A5050696776,man,medium,"Danda, usually male"
+A5006117761,man,medium,"Bhavya, usually male"
+A5014615052,man,medium,Known researcher (Yingxia Shao)
+A5062277151,man,medium,"Peidong, usually male"
+A5022714894,man,medium,"Zhichao, usually male"
+A5016073964,man,high,Known researcher (Cheng Soon Ong)
+A5067585932,man,medium,"Yingqiang, usually male"
+A5012014905,man,medium,"Fei, usually male"
+A5071470657,man,low,web check: not found
+A5009492797,woman,high,Known researcher (Jen Jen Chung)
+A5021488526,woman,high,Middle name Eleanor
+A5101838977,man,medium,"Rui, usually male"
+A5038771285,woman,high,Known researcher (Finale Doshi-Velez)
+A5108798840,man,low,web check: not found
+A5073622492,man,medium,"Chris, usually male"
+A5012209802,woman,medium,Known researcher (Yongqin Xian)
+A5060602974,man,medium,"web check: LinkedIn gives first name Sam, no pronouns"
+A5035239090,woman,high,Known researcher (Sharid Loáiciga)
+A5012125124,man,high,web check: UZH LiRI staff page uses he
+A5056406128,man,medium,Known researcher (Yarden As)
+A5037121632,man,low,web check: not found
+A5026488763,woman,low,"Yihan, weak female cue"
+A5100760604,man,medium,"Gagandeep, usually male"
+A5100650176,man,low,web check: not found
+A5028221774,man,low,web check: not found
+A5030838773,man,medium,"Seijin, usually male"
+A5030219017,man,medium,"Ellery, usually male"
+A5081134111,man,medium,"An-phi, usually male"
+A5074865219,man,medium,"Yulun, usually male"
+A5027122418,man,medium,Known researcher (Yujia Bao)
+A5046166936,man,high,web check: UNIGE profile uses he
+A5005191608,woman,low,"Yinan, weak female cue"
+A5100518511,man,medium,"Jie, usually male"
+A5003636029,man,high,"Expanded name Sascha, male"
+A5041439282,man,medium,"Poorya, usually male"
+A5025445347,woman,medium,Jieting usually female
+A5050411756,man,medium,"Janis, usually male"
+A5101793596,woman,low,Mengjie often female
+A5045777220,man,medium,"Yatao, usually male"
+A5080341961,man,medium,"Sree, usually male"
+A5016703530,man,high,web check: EPFL LIONS biography uses he
+A5102697504,man,medium,"Shaobo, usually male"
+A5011140675,man,medium,"Zimu, usually male"
+A5102810773,man,medium,"Yuejiang, usually male"
+A5081763612,man,medium,"Saibo, usually male"
+A5101028320,man,medium,"Lie, usually male"
+A5100777475,man,medium,"Ruijie, usually male"
+A5029897535,man,medium,"Sina, usually male"
+A5041075732,man,medium,"Rowan, usually male"
+A5032017736,man,medium,"Yuhang, usually male"
+A5040251587,woman,low,Qing often female
+A5103231202,man,medium,"Zifan, usually male"
+A5029877298,man,medium,"Suman, usually male"
+A5078892242,man,medium,"Yoshija, usually male"
+A5038615871,man,medium,"Shadi, usually male"
+A5103977579,man,medium,"Shashi, usually male"
+A5016755046,woman,medium,Bingqing usually female
+A5013718214,man,medium,"Yang, usually male"
+A5023714516,man,low,web check: not found
+A5100416080,woman,low,"Yuxin, weak female cue"
+A5020700841,woman,high,Known researcher (Ngoc Thang Vu)
+A5112618683,man,medium,"Shaoduo, usually male"
+A5076382847,woman,medium,"Initials A M, likely Anne-Marie"
+A5070203567,man,medium,"Terry, usually male"
+A5027377212,man,medium,"Nikita, usually male"
+A5103244807,woman,low,Silin often female
+A5101877051,man,medium,"Xiaochen, usually male"
+A5101713885,man,medium,"Jie, usually male"
+A5102491705,man,medium,"Lingjing, usually male"
+A5002797727,woman,low,"Yingji, weak female cue"
+A5042755676,man,medium,"Yubo, usually male"
+A5102941528,man,medium,"Ya-ping, usually male"
+A5039687466,man,medium,"Yuhuang, usually male"
+A5101420651,man,medium,"Lingxiao, usually male"
+A5083651238,man,medium,"Kuangyu, usually male"
+A5108355532,man,medium,"Dominique, usually male"
+A5108689235,man,medium,"Yura, usually male"
+A5031291897,man,medium,"Jiaxu, usually male"
+A5025196309,woman,high,Known researcher (Mackenzie Mathis)
+A5073000458,man,medium,"Furui, usually male"
+A5073680671,man,medium,"Zhixian, usually male"
+A5066224729,man,high,Catalan Àlex is male
+A5101838570,man,medium,"Sina, usually male"
+A5109860004,man,medium,"Garimella, usually male"
+A5102203761,woman,low,Xiao often female
+A5065786740,woman,low,Qingran often female
+A5044945190,man,medium,"Haotong, usually male"
+A5053813109,woman,medium,Sandy usually female
+A5030433880,woman,high,"Leslie, female name"
+A5020715720,man,medium,"Jamie, usually male"
+A5101532923,man,high,Known researcher (Yi-Cheng Zhang)
+A5101203399,man,medium,"Yifan, usually male"
+A5064336794,man,medium,"Sina, usually male"
+A5022499594,man,medium,"Yuanming, usually male"
+A5056004784,man,medium,"Junchi, usually male"
+A5041470575,man,medium,"Bhavya, usually male"
+A5100748443,man,medium,"Shubhashis, usually male"
+A5071668416,man,high,Known researcher (Xiaohua Zhai)
+A5110664465,woman,low,"Chen, weak female cue"
+A5035810113,man,medium,"Akshay, usually male"
+A5061643764,man,medium,"Wei, usually male"
+A5071419221,man,medium,"Nikita, usually male"
+A5058136288,man,medium,"Farnood, usually male"
+A5000483812,man,medium,"Chunyang, usually male"
+A5081307846,man,high,Known researcher (Jordan Boyd-Graber)
+A5086947317,man,medium,"Nikita, usually male"
+A5080519454,woman,medium,Conny usually female
+A5082686754,man,medium,"Nikita, usually male"
+A5002615744,man,high,Known researcher (Tal Ben-Nun)
+A5115940085,man,medium,"Weijie, usually male"
+A5088035307,man,medium,"Guoyan, usually male"
+A5008726578,man,medium,"Weifeng, usually male"
+A5005538082,man,medium,"Bicheng, usually male"
+A5100391116,woman,medium,"Qian, usually female"
+A5017343435,man,medium,"Jiaoda, usually male"
+A5001091279,man,high,Catalan Joan is male
+A5115666590,man,medium,"Tianyu, usually male"
+A5014389194,woman,medium,Jing usually female
+A5093452543,woman,high,"Jasmin, female name"
+A5074655314,woman,low,"Yuning, weak female cue"
+A5079136122,man,medium,"Sina, usually male"
+A5004882141,woman,low,"Fei Qing, weak female cue"
+A5012423196,man,low,web check: not found
+A5057208641,man,medium,"Bingcong, usually male"
+A5078707812,man,medium,"Zhuan, usually male"
+A5040498107,man,medium,"Liangze, usually male"
+A5069931383,woman,high,Known researcher (Alexis Palmer)
+A5068253534,man,medium,"Yinghao, usually male"
+A5056918546,man,medium,"Boqi, usually male"
+A5100325337,man,medium,"Hongwei, usually male"
+A5100322188,man,high,web check: CityU profile and EPFL news use he
+A5040588285,woman,medium,Patricia as given name
+A5100404392,man,medium,"Ziqi, usually male"
+A5084716655,woman,low,Xiaoran often female
+A5006591088,man,medium,"Tiancheng, usually male"
+A5105102980,man,medium,"Brown, usually male"
+A5063848737,woman,low,"Hyphenated name, weak female cue"
+A5031647176,man,medium,"Armeen, usually male"
+A5059287691,man,medium,"Jianqi, usually male"
+A5037177081,man,medium,"Hoyoung, usually male"
+A5100366067,man,medium,"Dong, usually male"
+A5080397455,man,medium,"Jemin, usually male"
+A5005464029,man,medium,"Zuowen, usually male"
+A5101433884,man,medium,"Wenguan, usually male"
+A5038466411,man,medium,"Dominique, usually male"
+A5082285837,man,medium,"Ameya, usually male"
+A5089149250,woman,low,Xinrui often female
+A5011169398,man,high,Known researcher (Sharada Mohanty)
+A5070513586,man,high,Known researcher (Kay Brodersen)
+A5100346613,woman,medium,"Likely Fanny Yang, ETH"
+A5115604696,woman,low,"Chen, weak female cue"
+A5074033253,man,high,"Expanded name Jean, male"
+A5047490037,man,medium,"Mahei, usually male"
+A5091518967,man,medium,"Tianfei, usually male"
+A5053726723,man,high,Known researcher (Themis Palpanas)
+A5101934265,man,low,web check: not found
+A5100627209,man,medium,"Shijun, usually male"
+A5051709353,man,medium,"Anh, usually male"
+A5045444194,man,medium,"Alexis, usually male"
+A5113130010,man,medium,"Shuming, usually male"
+A5042234223,man,medium,"Rui, usually male"
+A5092831388,man,medium,"Alexis, usually male"
+A5113457676,man,high,"Expanded name Skanda, male"
+A5102221941,woman,low,Xiaoxi often female
+A5048755591,man,medium,"Chenyu, usually male"
+A5100419419,woman,low,"Xiaoyu, weak female cue"
+A5100337560,woman,low,"Chen, weak female cue"
+A5051355265,man,low,web check: not found
+A5037318039,man,medium,"Honglu, usually male"
+A5100331867,man,low,web check: not found
+A5046409172,man,medium,"Tianqing, usually male"
+A5164112469,man,medium,"Chunyang, usually male"
+A5036322364,man,high,Known researcher (Soham De)
+A5059550439,man,medium,"Wenyuan, usually male"
+A5046881440,man,medium,"Arya, usually male"
+A5047351155,woman,low,"Hông-Ân, weak female cue"
+A5058600024,man,high,Bosnian Jasmin is male
+A5100344079,man,medium,"Cheng, usually male"
+A5087178680,man,medium,"Wanhao, usually male"
+A5104001613,man,medium,"Songyou, usually male"
+A5049102663,man,medium,"Buddhima, usually male"
+A5104294461,man,medium,"Robin Chan, male name use"
+A5060727664,man,medium,"Huldrych, usually male"
+A5061682964,man,medium,"Shiba, usually male"
+A5038265149,man,low,web check: not found
+A5045946026,woman,medium,Yinya usually female
+A5052001006,woman,high,"Shannon, female name"
+A5091753287,man,medium,"Jordan, usually male"
+A5101488340,woman,low,"Huan Sun, likely female"
+A5003957533,man,low,web check: not found
+A5042751748,woman,low,web check: not found
+A5088363215,woman,high,"Kim, female name"
+A5101559590,man,medium,"Zhenyu, usually male"
+A5055370666,woman,medium,"Piriyakorn, usually female"
+A5086771628,man,medium,"Zhaochong, usually male"
+A5003735826,woman,high,"Felice, female name"
+A5043264869,woman,high,"Maghi, female name"
+A5040519309,man,medium,"Aolin, usually male"
+A5045240612,man,medium,"Hanxu, usually male"
+A5102688391,man,medium,"Xuanchen, usually male"
+A5091256297,man,medium,"Sai, usually male"
+A5102323261,woman,high,Known researcher (Shuheng Zhou)
+A5057849336,man,medium,"Leello, usually male"
+A5103168253,man,medium,"Yilang, usually male"
+A5057903527,man,medium,"Janis, usually male"
+A5103220846,man,medium,"Mutian, usually male"
+A5091520355,man,medium,"Teguh, usually male"
+A5001889488,man,medium,"Chenchen, usually male"
+A5038930719,woman,medium,Burmese Win Pa Pa
+A5087664142,man,medium,"Anjany, usually male"
+A5100330142,man,low,web check: not found
+A5101722546,man,medium,"Jie, usually male"
+A5005193721,woman,high,"Rati, female name"
+A5100445616,woman,medium,Xia usually female
+A5101141560,man,medium,"Junyao, usually male"
+A5022183918,man,medium,"Xiaoyi, usually male"
+A5112199217,man,high,Finnish Kari is male
+A5100601283,man,medium,"Jiawei, usually male"
+A5064783033,man,medium,"Kris, usually male"
+A5084773758,man,medium,"Young, usually male"
+A5109724285,man,medium,"Yahang, usually male"
+A5112265206,woman,low,"Yiyang, weak female cue"
+A5114414148,man,medium,"Matin, usually male"
+A5015766325,man,medium,"Shijie, usually male"
+A5100609046,woman,low,Boya often female
+A5076301534,man,medium,"Banriskhem, usually male"
+A5029329656,man,medium,"Yizhou, usually male"
+A5072675110,woman,low,"Korean name, weak female cue"
+A5010753766,man,medium,"Shaokai, usually male"
+A5067158103,man,medium,"Fengyu, usually male"
+A5011927657,woman,high,"Nour, female name"
+A5100708723,man,medium,"Yifan, usually male"
+A5120062663,man,high,web check: UZH LiRI staff page uses he
+A5072542173,woman,high,"Nasim, female name"
+A5012481985,woman,high,"Nour, female name"
+A5064706415,woman,low,"Qinhan, weak female cue"
+A5068048142,man,low,web check: not found
+A5063170074,man,medium,"Zhicong, usually male"
+A5078634844,man,medium,"Jiheng, usually male"
+A5107893868,man,medium,"Shashi, usually male"
+A5072248915,woman,medium,"Yuqian, usually female"
+A5013001852,woman,medium,"Tingyu, usually female"
+A5100347785,man,medium,"Ming, usually male"
+A5113150806,man,medium,"Kehan, usually male"
+A5100440604,man,medium,"Jue, usually male"
+A5113131184,man,medium,"Tianxu, usually male"
+A5101025180,man,medium,"Teng, usually male"
+A5023823294,woman,medium,Yumeng usually female
+A5072402741,woman,medium,Known researcher (Xinwei Shen)
+A5016083472,man,medium,"Huanxiang, usually male"
+A5098782218,man,medium,"Dominique, usually male"
+A5101561475,man,medium,"Hantian, usually male"
+A5100633981,woman,medium,Mian usually female
+A5101661867,woman,low,"Xiao, weak female cue"
+A5054652558,woman,low,"Ning, weak female cue"
+A5099148559,woman,high,"Jasmin, female name"
+A5090254946,man,medium,"Kebene, usually male"
+A5053137750,man,medium,Known roboticist Ashwini Shukla
+A5098978186,man,medium,"Terry, usually male"
+A5090779895,woman,low,"Middle name Andrea, ambiguous"
+A5062892160,woman,high,"Camille, female name"
+A5100436505,man,medium,"Limin, usually male"
+A5091986042,man,medium,"Dongdong, usually male"
+A5074328657,man,medium,"Boling, usually male"
+A5074135845,woman,high,Known researcher (Laurence de Leval)
+A5074099926,man,medium,"Chenxuan, usually male"
+A5073847508,man,low,web check: not found
+A5075546359,man,medium,"Shashi, usually male"
+A5101837435,man,medium,"Hanqing, usually male"
+A5100458657,woman,medium,Xiaoxiao usually female
+A5095084480,woman,low,Xiaotian often female
+A5075895205,man,medium,"Zuoyue, usually male"
+A5053063022,man,medium,"Chris, usually male"
+A5051368585,man,medium,"Po-jui, usually male"
+A5076278380,man,medium,"Yanke, usually male"
+A5073299519,man,medium,"Tian, usually male"
+A5101726005,man,medium,"Shashi, usually male"
+A5073156743,woman,high,Middle name Yvonna
+A5100607707,man,high,Middle name David
+A5077768872,man,medium,"Terry, usually male"
+A5076814591,woman,medium,Xinxin usually female
+A5055323598,man,medium,"Truc-vien, usually male"
+A5070873457,woman,medium,Swiss Sina is female
+A5055447150,woman,medium,Indian Nikita is female
+A5071733793,woman,low,"Sasha, likely female here"
+A5083703296,man,medium,"Dong, usually male"
+A5065071148,man,low,"Initial J, Spanish surname"
+A5100782471,man,medium,"Jiawei, usually male"
+A5101366359,man,medium,"Zhuxian, usually male"
+A5101296807,man,medium,"Yizhou, usually male"
+A5085090900,man,low,web check: not found
+A5100938092,man,medium,"Wenqi, usually male"
+A5064049697,woman,low,German Janne often female
+A5085853594,man,low,web check: not found
+A5100966520,man,medium,"Shijun, usually male"
+A5060058384,man,low,web check: not found
+A5087148487,man,medium,"Peva, usually male"
+A5087111627,man,medium,"Dingzhu, usually male"
+A5101264781,man,medium,"Yiming, usually male"
+A5085996450,man,low,web check: not found
+A5086604475,man,medium,"Haochih, usually male"
+A5061215231,man,medium,"Jie, usually male"
+A5101231041,man,medium,"Han, usually male"
+A5063412202,man,medium,"Yunke, usually male"
+A5100346603,man,low,web check: not found
+A5063244616,man,low,web check: not found
+A5100776909,woman,medium,Ying usually female
+A5100377386,man,low,web check: not found
+A5082967906,man,medium,"Chang, usually male"
+A5101469520,man,medium,"Dachuan, usually male"
+A5089915571,man,medium,"Gokcan, usually male"
+A5089741364,man,medium,"Yen-huan, usually male"
+A5100429293,woman,low,Yan Yun often female
+A5100317994,man,medium,"Wei, usually male"
+A5101532408,man,medium,"Jingxuan, usually male"
+A5048076960,man,medium,"Jiqing, usually male"
+A5056294284,man,medium,"Deng-ping, usually male"
+A5100416386,man,medium,"Dongdong, usually male"
+A5100671886,woman,low,Junling often female
+A5100688045,woman,low,"Hua, weak female cue"
+A5100379419,man,medium,"Tianyu, usually male"
+A5057105237,woman,medium,"Yamane, usually female"
+A5087777809,man,low,web check: not found
+A5068884216,man,medium,"Zili, usually male"
+A5100708726,man,medium,"Yifan, usually male"
+A5067890335,woman,medium,"Yamin, usually female"
+A5079793140,man,medium,"Fang, usually male"
+A5066494186,man,low,web check: not found
+A5081170827,man,low,web check: not found
+A5100331131,man,medium,"Xiang, usually male"
+A5048127669,man,medium,"Zhou, usually male"
+A5094040119,woman,medium,"Izia Xiaoxiao, female names"
+A5024773903,man,medium,"Qinghao, usually male"
+A5008860425,man,medium,"Xiaozhe, usually male"
+A5011649222,man,low,web check: not found
+A5011359682,man,medium,"Chang, usually male"
+A5030433607,man,low,web check: not found
+A5109331542,man,medium,"Imon, usually male"
+A5031102089,man,medium,"Jan-nico, usually male"
+A5010329047,man,low,web check: not found
+A5010076419,man,low,web check: not found
+A5031928432,man,medium,"Dominique, usually male"
+A5108872676,woman,low,"Wanyun, weak female cue"
+A5033127141,man,medium,"Vansh, usually male"
+A5107858294,man,medium,"Yujie, usually male"
+A5034076533,man,medium,"March, usually male"
+A5103069680,man,high,Known researcher (Yi Tay)
+A5034081668,man,medium,"Arya, usually male"
+A5104294805,woman,low,web check: not found
+A5104178652,man,low,web check: not found
+A5104114823,man,low,web check: not found
+A5008068694,man,medium,"Jaime, usually male"
+A5136037969,man,medium,"Haotong, usually male"
+A5037060733,man,medium,"Sina, usually male"
+A5038032828,man,medium,"Kadek, usually male"
+A5038228909,man,medium,"Yuanzhe, usually male"
+A5038563167,man,medium,"Kaicheng, usually male"
+A5039460327,man,medium,"Rui, usually male"
+A5028518976,woman,low,"Yutong, weak female cue"
+A5110025995,man,medium,"Marian, usually male"
+A5012173647,man,medium,"Xingyu, usually male"
+A5028278516,man,high,Known researcher (Kay Axhausen)
+A5021349169,man,medium,"Zhongnan, usually male"
+A5112859106,man,medium,Likely Gianni Di Caro
+A5022087647,woman,medium,Vilasini usually female
+A5018905679,woman,medium,Known researcher (Deniz Bayazit)
+A5022608239,woman,high,"Tacha, female name"
+A5018202004,man,medium,"Wenqi, usually male"
+A5113683099,man,high,"Expanded name Partha, male"
+A5023667145,woman,medium,Shiko usually female
+A5114034784,man,medium,"Junchi, usually male"
+A5047978258,man,medium,"Shashi, usually male"
+A5016054994,man,high,Known researcher (Chiyuan Zhang)
+A5114847757,man,medium,"Nikita, usually male"
+A5015108657,man,medium,"Dominique, usually male"
+A5014668625,man,medium,"Madhur, usually male"
+A5110511320,man,medium,"Cijo, usually male"
+A5025993851,man,medium,"Xinyu, usually male"
+A5013602697,man,medium,"Jin, usually male"
+A5026227210,woman,low,"Tianlu, weak female cue"
+A5012917895,woman,medium,Geemi usually female
+A5026780170,man,medium,"Cheng, usually male"
+A5012909927,woman,medium,Zhiruo usually female
+A5027549587,man,medium,"Jiugeng, usually male"
+A5115962422,woman,low,"Turkish Deniz, unisex"
+A5041130563,man,medium,Known researcher (Morgan Harvey)
+A5112998635,man,medium,"Jiduan, usually male"
+A5102963967,man,medium,"Yehao, usually male"
+A5103041611,man,medium,"Mengshi, usually male"
+A5041969260,woman,low,"Aixiu, weak female cue"
+A5004077064,man,medium,"Ping, usually male"
+A5002035302,woman,low,"Jiaqi, weak female cue"
+A5004987332,woman,low,"Yilei, weak female cue"
+A5042988687,woman,medium,"Niky Bruchon, female"
+A5004783670,man,medium,"Han, usually male"
+A5004344524,man,medium,"Dominique, usually male"
+A5004621309,man,medium,"Tiannan, usually male"
+A5046848925,man,medium,"Alexis, usually male"
+A5047523245,woman,low,"Shu, weak female cue"
+A5102159232,man,medium,"Daning, usually male"
+A5043044679,man,medium,"Andisheh, usually male"
+A5101848358,man,medium,"Tianlin, usually male"
+A5002578503,woman,medium,Chenjing usually female
+A5005432086,woman,high,Known researcher (Sharid Loáiciga)
+A5101941950,man,medium,"Pinjia, usually male"
+A5115603674,man,medium,"Dong, usually male"
+A5100417214,man,low,web check: not found
+A5115596112,woman,medium,Jing usually female
+A5098622095,woman,medium,"Amane, usually female"
+A5115595784,woman,low,"Yuxin, weak female cue"
+A5100423435,man,low,web check: not found
+A5164080429,woman,low,"Rong Hua, weak female cue"
+A5100341718,man,low,web check: not found
+A5164066489,man,low,web check: not found
+A5163615644,man,medium,"Hongwei, usually male"
+A5163577272,woman,low,"Wanyun, weak female cue"
+A5115752411,woman,medium,"Itlala, usually female"
+A5163541801,woman,high,Same name as known Niao He
+A5116873652,man,low,web check: not found
+A5100406609,man,medium,"Siyuan, usually male"
+A5100406104,man,medium,"Xinyu, usually male"
+A5120251239,woman,high,"Jasmin, female name"
+A5100393899,man,medium,"Chong, usually male"
+A5098822624,woman,low,"Yan, weak female cue"
+A5098907228,man,low,web check: not found
+A5100428120,woman,low,"Yu-wen, weak female cue"
+A5114913598,man,low,web check: not found
+A5098398455,man,low,web check: not found
+A5114987682,man,medium,"Mika, usually male"
+A5113261156,man,medium,"Jirui, usually male"
+A5113336001,woman,medium,Jing usually female
+A5100457983,man,low,web check: not found
+A5094280061,man,low,web check: not found
+A5164170940,woman,low,"Shih-yun, weak female cue"
+A5164158320,man,medium,"Bohan, usually male"
+A5100456311,woman,low,"Yan, weak female cue"
+A5113455966,man,high,Known researcher (Dominique de Werra)
+A5113581956,man,medium,web check: Krebsliga documents give first name Rudolf
+A5164137333,man,low,web check: not found
+A5095776589,man,medium,"Xianzhe, usually male"
+A5095886633,man,medium,"Nikita, usually male"
+A5113777463,woman,low,"Yifei, weak female cue"
+A5095899159,man,low,web check: not found
+A5114106909,man,medium,"Ruida, usually male"
+A5114148700,man,medium,"Ching, usually male"
+A5100442218,man,low,web check: not found
+A5114242037,woman,high,"Jasmin, female name"
+A5114336082,man,medium,"Wei, usually male"
+A5097371380,man,medium,"Zhaoning, usually male"
+A5114847406,woman,medium,Ashwini usually female
+A5098067433,man,low,web check: not found
+A5100438499,woman,low,"Zilin, weak female cue"
+A5100436631,man,medium,"Jie, usually male"
+A5164110391,woman,medium,Jing usually female
+A5100393893,man,medium,"Chong, usually male"
+A5162717314,man,medium,"Yihang, usually male"
+A5163404882,man,medium,"Peiyuan, usually male"
+A5100393792,woman,low,"Lin, weak female cue"
+A5100366117,man,medium,"Dong, usually male"
+A5129681946,man,medium,"Ziwei, usually male"
+A5100323752,man,medium,"Wei, usually male"
+A5162235049,man,medium,"Chris, usually male"
+A5100324328,woman,low,"Yufei, weak female cue"
+A5133824263,man,medium,"Jiongfan, usually male"
+A5100366062,man,medium,"Dong, usually male"
+A5135311347,man,low,web check: not found
+A5100365613,woman,low,"Yifei, weak female cue"
+A5100360148,man,low,web check: not found
+A5136440416,man,low,web check: not found
+A5100346631,woman,low,"Possibly Fanny Yang, ETH"
+A5137871161,woman,low,"Cen, weak female cue"
+A5143402815,man,medium,"Boshi, usually male"
+A5162008497,woman,medium,"Modelice, usually female"
+A5143672912,man,medium,"Terry, usually male"
+A5161742053,woman,high,"Hedi, female name"
+A5144633476,man,medium,"Bingcong, usually male"
+A5145261978,woman,low,"Wanyun, weak female cue"
+A5160408594,woman,low,"Nicola, Swiss female usage"
+A5145365690,woman,low,"Yunzhen, weak female cue"
+A5146651217,man,medium,"Yatao, usually male"
+A5155439987,man,medium,web check: LinkedIn gives first name Nikos
+A5100346326,man,medium,"Yiming, usually male"
+A5158786530,man,medium,"Nadipelli, usually male"
+A5100375981,woman,low,"Yuxuan, weak female cue"
+A5113158174,woman,low,"Turkish Gizay, female-leaning"
+A5129203878,man,medium,Likely Mario Giulianelli
+A5100257944,woman,low,"Changling, weak female cue"
+A5120362937,man,medium,"Alexi, usually male"
+A5163371938,woman,low,"Yuxin, weak female cue"
+A5120403636,man,medium,"Devicharith, usually male"
+A5159388012,woman,high,Known researcher (Mascha Kurpicz-Briki)
+A5120560726,man,low,web check: not found
+A5120755656,man,medium,"Yiming, usually male"
+A5123662996,man,medium,"Siwei, usually male"
+A5125115986,woman,medium,Reversed: given name Mira
+A5162711625,man,medium,"Tong, usually male"
+A5100389535,man,medium,"Zhenyu, usually male"
+A5100388367,man,low,web check: not found
+A5162508211,man,high,"Likely Andreas Krause, ETH"
+A5128637091,man,medium,"Wei, usually male"
+A5125325633,man,low,web check: not found
+A5100322179,woman,low,"Chen, weak female cue"
+A5125548356,man,low,web check: not found
+A5126519555,man,low,web check: not found
+A5100378779,man,medium,"Tong, usually male"
+A5100377963,man,medium,"Yiming, usually male"
+A5128338120,woman,low,"Shiyu, weak female cue"
+A5100377950,man,medium,"Yiming, usually male"
+A5100323750,man,medium,"Wei, usually male"
+A5100377941,man,medium,"Yiming, usually male"
+A5128353389,man,medium,"Zhi, usually male"
+A5100375986,woman,low,"Yuxuan, weak female cue"
+A5101842429,man,medium,"Zhe, usually male"
+A5113145351,man,medium,"Kanghwi, usually male"
+A5101481357,man,medium,"Xiang, usually male"
+A5101440908,man,low,Reversed name Zhe Su
+A5103170781,man,medium,"Yuansi, usually male"
+A5101458724,man,low,web check: not found
+A5103145598,man,medium,"Sölvi, usually male"
+A5101459784,woman,low,"Lin, weak female cue"
+A5103093144,man,medium,"Mengyang, usually male"
+A5101481714,woman,low,"Yue, weak female cue"
+A5112982750,man,medium,"Yuxing, usually male"
+A5101486583,woman,low,"Lin, weak female cue"
+A5103054756,man,low,web check: not found
+A5102972179,man,medium,"Ngoc, usually male"
+A5101519937,man,low,web check: not found
+A5102917855,man,medium,"Anh, usually male"
+A5101549934,woman,low,"Shuangqi, weak female cue"
+A5101433919,woman,low,"Lin, weak female cue"
+A5103235511,man,medium,"Kuan-hui, usually male"
+A5101425156,man,medium,"Yifan, usually male"
+A5101399603,woman,low,"Xiaoyuan, weak female cue"
+A5101399361,man,medium,"Wei, usually male"
+A5101373000,woman,low,Reversed: given name Yan
+A5103325581,man,medium,"Wei, usually male"
+A5101328016,man,medium,"Shanglun, usually male"
+A5103655255,woman,low,"Wen, weak female cue"
+A5103828664,woman,low,"Thanh, weak female cue"
+A5101296099,man,medium,"Ziyao, usually male"
+A5104171902,man,medium,"Wanyang, usually male"
+A5101265440,woman,low,"Yutong, weak female cue"
+A5104205985,woman,low,"Shufan, weak female cue"
+A5105300147,man,low,web check: not found
+A5105464125,woman,medium,Known researcher (Jieyu Zhao)
+A5106542734,man,medium,"Yiming, usually male"
+A5102917671,man,medium,"Jiawei, usually male"
+A5102892389,man,medium,"Yiding, usually male"
+A5102850249,man,medium,"Dominique, usually male"
+A5094134621,man,medium,"Jamo, usually male"
+A5101839674,woman,low,"Shu, weak female cue"
+A5101875606,man,medium,"Shengyu, usually male"
+A5101886049,man,medium,"Liangwei, usually male"
+A5101890076,man,medium,"Tian, usually male"
+A5101821552,woman,medium,"Maris, usually female"
+A5101809701,man,medium,"Zhuofan, usually male"
+A5101907770,man,medium,"Jie, usually male"
+A5101917467,man,medium,"Qingzhou, usually male"
+A5101768654,man,medium,"Qiyang, usually male"
+A5101746971,man,medium,"Yihang, usually male"
+A5101744832,woman,low,"Xinjie, weak female cue"
+A5101737983,woman,low,Mengjie often female
+A5101936004,man,medium,"Zhenyu, usually male"
+A5101953290,man,medium,"Zhiyuan, usually male"
+A5102000220,man,medium,"Shihao, usually male"
+A5102819525,man,medium,"Jiaming, usually male"
+A5102015856,woman,low,Boya often female
+A5102567261,man,medium,"Shengzhao, usually male"
+A5102743275,woman,low,"Weiwei, weak female cue"
+A5101701475,man,medium,web check: PubMed record gives first name Benjamin
+A5101695540,man,medium,"Xin, usually male"
+A5101686445,man,medium,"Zehao, usually male"
+A5102776532,woman,low,"Yurui, weak female cue"
+A5102789641,man,medium,"Hongyi, usually male"
+A5102809432,man,medium,"Deba, usually male"
+A5102813327,woman,low,"Yao, weak female cue"
+A5101651972,woman,low,"Yao, weak female cue"
+A5101641066,man,medium,"Yatao, usually male"
+A5101618176,woman,low,"Expanded name Yixuan, female-leaning"
+A5102818662,man,medium,"Zhejun, usually male"
+A5101188118,man,medium,"Seijin, usually male"
+A5101182216,man,medium,"Ruizhe, usually male"
+A5106570394,man,medium,"Nakka, usually male"
+A5100655246,woman,low,"Junqiu, weak female cue"
+A5100705957,man,low,web check: not found
+A5100703848,man,medium,"Feiyu, usually male"
+A5100688517,man,medium,"Tong, usually male"
+A5110498427,man,low,web check: not found
+A5100688231,woman,low,"Yue, weak female cue"
+A5100684974,man,medium,"Jin, usually male"
+A5100678094,woman,low,"Xian, weak female cue"
+A5110663378,man,medium,"Balwinder, usually male"
+A5100666555,man,medium,"Yang, usually male"
+A5111005885,woman,high,"Teruka, female name"
+A5100666525,man,low,web check: not found
+A5111054426,man,low,web check: not found
+A5111154157,man,medium,"Quincy, usually male"
+A5111227748,woman,low,"Su Min, weak female cue"
+A5111260534,man,medium,"Wenyuan, usually male"
+A5110193488,man,low,web check: not found
+A5111311857,woman,low,"Yung-hsuan, weak female cue"
+A5111747020,man,low,web check: not found
+A5112039585,man,medium,"Jani, usually male"
+A5112045231,man,high,web check: TUM and Wikipedia biographies use his
+A5100638293,woman,low,"Yilin, weak female cue"
+A5100637864,man,medium,"Ziwei, usually male"
+A5112056019,man,low,web check: not found
+A5112115963,man,low,Reversed name Run-hua Xu
+A5112542756,man,low,web check: not found
+A5112789450,woman,medium,Likely Ardita Driza Maurer
+A5100620300,man,medium,"Xianpei, usually male"
+A5100618135,man,medium,"Tianqi, usually male"
+A5112966036,woman,low,"Geni, weak female cue"
+A5112979480,man,low,web check: not found
+A5110312395,woman,low,"Changling, weak female cue"
+A5110193487,man,medium,"Hoai, usually male"
+A5107100734,woman,low,"Zhi Wen, weak female cue"
+A5100776276,man,low,web check: not found
+A5101135146,man,low,web check: not found
+A5107747746,man,medium,"Pan, usually male"
+A5107864329,man,high,"Expanded name Micha, male"
+A5107883424,man,medium,web check: Patent record gives first name Mauro
+A5107923354,man,medium,"Yiwei, usually male"
+A5101002877,woman,low,"Yifei, weak female cue"
+A5108758840,man,medium,"Zhengqing, usually male"
+A5108813446,man,low,web check: not found
+A5100836485,man,medium,"Zhaoning, usually male"
+A5108898332,woman,low,"Yixin, weak female cue"
+A5108984009,woman,medium,"Adria, usually female"
+A5100780346,woman,low,"Wenqing, weak female cue"
+A5109674624,man,medium,"Michi, usually male"
+A5109744440,man,medium,"Zhuowei, usually male"
+A5100769983,woman,low,"Siyi, weak female cue"
+A5110148366,man,low,web check: not found
+A5100767024,woman,low,"Zhiyi, weak female cue"
+A5109763603,man,medium,"Yoga, usually male"
+A5100764495,man,low,web check: not found
+A5109787260,man,medium,"Hailin, usually male"
+A5109839101,man,low,web check: not found
+A5109883093,man,medium,"Tzu-chien, usually male"
+A5100753053,woman,low,"Yi Xin, weak female cue"
+A5100750949,man,medium,"Yuanzhi, usually male"
+A5100746427,woman,low,"Ning, weak female cue"
+A5100737005,man,medium,"Xin, usually male"
+A5100735602,man,medium,"Zhongyu, usually male"
+A5110067433,man,low,web check: not found
+A5100732089,woman,low,"Yan, weak female cue"
+A5110067569,woman,medium,Jing usually female
+A5101975561,woman,low,"Xuan, weak female cue"
+A5072713551,man,low,web check: not found
+A5094056945,man,medium,Turkish Tuna is male
+A5032742366,man,low,"Siang Yew, male-leaning"
+A5030330287,man,medium,"Cheng, usually male"
+A5031046176,man,high,web check: EPFL Graph Search biography uses he
+A5031074685,man,low,web check: not found
+A5031262926,man,low,web check: not found
+A5031788665,man,low,web check: not found
+A5031972170,man,medium,"Nikita, usually male"
+A5032278939,woman,high,"Laurence, female name"
+A5032466952,man,low,web check: not found
+A5032537587,woman,high,"Manel, female name"
+A5032767467,man,high,Known researcher (Jey Han Lau)
+A5029967759,man,medium,"Jun, usually male"
+A5032794917,man,medium,"Hao-yu, usually male"
+A5032930986,man,high,Middle name David
+A5033003852,man,high,Known researcher (Terry Sejnowski)
+A5033051342,man,medium,"Chaoran, usually male"
+A5033410023,man,medium,"Yifan, usually male"
+A5033451678,man,medium,"web check: Likely Edouard Battegay, directory lists male"
+A5033531440,woman,low,"Luyuan, weak female cue"
+A5033580316,man,high,"Expanded name Eike, male"
+A5033672325,man,medium,"Korrawe, usually male"
+A5030134177,man,low,web check: not found
+A5029735875,man,medium,"Gurjeet, usually male"
+A5033818849,man,medium,web check: EPFL paper gives first name Sébastien
+A5025831211,woman,low,"Yu-soo, weak female cue"
+A5024304902,man,medium,"Po-chien, usually male"
+A5024597794,man,medium,"Maosheng, usually male"
+A5024901421,woman,low,"Yilin, weak female cue"
+A5024965685,man,low,web check: not found
+A5024972180,man,medium,"Yang, usually male"
+A5025201374,man,medium,"Yang, usually male"
+A5025409131,man,medium,"Junli, usually male"
+A5025444477,woman,high,"Camille, female name"
+A5025501137,man,low,web check: not found
+A5025857464,woman,low,"Jingwen, weak female cue"
+A5029072143,woman,low,"Yan, weak female cue"
+A5026092637,man,low,web check: not found
+A5026305000,man,medium,"Sonam, usually male"
+A5026789384,woman,medium,"Muoi, usually female"
+A5027020832,man,medium,"Haowen, usually male"
+A5028066219,man,low,"Ming Quan, male-leaning"
+A5028143227,man,low,web check: not found
+A5028477382,man,medium,"Llorenç, usually male"
+A5028714734,man,medium,"Quansheng, usually male"
+A5028750131,man,medium,"Jie, usually male"
+A5033749533,man,medium,web check: IEEE record gives first name Matthieu
+A5033897060,man,medium,"Chong, usually male"
+A5093862927,man,medium,"web check: LinkedIn gives first name Sam, no pronouns"
+A5043875362,man,low,web check: not found
+A5042426111,man,low,web check: not found
+A5042428131,man,medium,"Hatef, usually male"
+A5042868113,man,medium,"Syang, usually male"
+A5042937780,man,medium,"Yucheng, usually male"
+A5042960843,woman,high,Middle name Yvonne
+A5043041404,man,high,web check: USI biography uses he
+A5043058321,man,low,web check: not found
+A5043209776,man,medium,"Chenkai, usually male"
+A5043645467,man,medium,"Sarven, usually male"
+A5044137644,man,high,web check: Harvard SEAS biography uses he
+A5041926738,woman,medium,"Sijia, usually female"
+A5044838078,woman,high,"Kiran, female name"
+A5045171815,woman,medium,"Arcsuta, usually female"
+A5045336142,woman,medium,Reversed: given name Yuanyuan
+A5045397071,man,medium,"Sary, usually male"
+A5045432484,man,medium,"Ortaer, usually male"
+A5045489410,man,high,Catalan Joan is male
+A5045507172,man,low,web check: not found
+A5045560420,man,medium,"Xingce, usually male"
+A5045595451,man,low,web check: not found
+A5041999289,man,low,web check: not found
+A5041900333,man,medium,"Hongru, usually male"
+A5034091529,man,medium,Known researcher (Camille Roelens)
+A5036801391,man,high,Known researcher (Shiva Kasiviswanathan)
+A5034203249,man,high,Known researcher (Ange Albertini)
+A5034854007,woman,low,"Yaxuan, weak female cue"
+A5034881834,woman,low,"Yiyang, weak female cue"
+A5034947184,man,medium,"Arshia, usually male"
+A5035461359,woman,low,"Jingqiu, weak female cue"
+A5035537768,man,low,"Expanded name Dingxi, weak cue"
+A5035607064,woman,medium,"Hadar, usually female"
+A5036631624,man,medium,"Henghui, usually male"
+A5036764888,man,medium,"Yiea-funk, usually male"
+A5037326211,man,medium,"Silèye, usually male"
+A5041809943,man,medium,"Hongyu, usually male"
+A5038357013,man,medium,"Millen, usually male"
+A5038885496,man,high,Known researcher (Kay Römer)
+A5039058296,man,low,web check: not found
+A5039253379,man,medium,"Yuetai, usually male"
+A5039301966,man,medium,"Zhenlan, usually male"
+A5040361857,man,low,web check: not found
+A5041184605,man,medium,"Yifan, usually male"
+A5041434096,man,medium,"Yiming, usually male"
+A5041497534,man,medium,"Wenjin, usually male"
+A5023877785,woman,high,web check: Birmingham staff page uses she
+A5023740310,man,low,web check: not found
+A5023554289,woman,low,"Yiyang, weak female cue"
+A5009010754,man,medium,"Taylor, usually male"
+A5006583907,man,high,Reversed: given name Daniil
+A5006907783,woman,medium,"Ying Shan, female-leaning"
+A5007288942,man,medium,"Boxi, usually male"
+A5007591704,man,medium,"Yulun, usually male"
+A5007610450,man,medium,"Baiyu, usually male"
+A5007625243,man,medium,"Chulin, usually male"
+A5007694333,man,high,Middle name Michael
+A5008499857,man,low,web check: not found
+A5008841864,woman,low,"Pui Yue, female-leaning"
+A5009103438,woman,low,"Yung-chen, weak female cue"
+A5006358445,woman,low,web check: not found
+A5009234990,man,medium,"Joshy, usually male"
+A5009443447,man,low,web check: not found
+A5009558001,man,medium,"Panin, usually male"
+A5009789007,man,low,web check: not found
+A5009882467,man,low,web check: not found
+A5010221383,woman,medium,web check: Bern papers give first name Annika
+A5010445307,woman,medium,"Minxia, usually female"
+A5010582486,woman,low,web check: not found
+A5010620570,man,low,web check: not found
+A5006432679,man,low,web check: not found
+A5006008705,man,medium,"Hehui, usually male"
+A5023515438,woman,medium,"Yishu, usually female"
+A5002509794,man,medium,"Zhaofei, usually male"
+A5000649649,man,medium,"Jaime, usually male"
+A5000969043,woman,high,Known researcher (Rumman Chowdhury)
+A5001325713,man,medium,"Yuki, usually male"
+A5001355092,man,low,web check: not found
+A5001580782,man,medium,Known researcher (Camille Minaudo)
+A5001803079,man,low,web check: not found
+A5002051017,man,medium,"Tiannan, usually male"
+A5002218750,man,high,web check: INDIAai interview uses his
+A5002455146,woman,medium,"Xintong, usually female"
+A5002862796,man,medium,"Lidong, usually male"
+A5005803135,man,medium,"Wenjie, usually male"
+A5003594111,man,low,"Expanded name Chau, weak cue"
+A5003794518,woman,low,"Hui-an, weak female cue"
+A5003942837,woman,medium,Known researcher (Yunan Yang)
+A5004067537,woman,low,"Changling, weak female cue"
+A5004450484,man,medium,"Dominique, usually male"
+A5005026261,man,medium,"Shuochao, usually male"
+A5005070427,man,low,web check: not found
+A5005325947,woman,high,web check: UNIGE page uses feminine French titles
+A5005481552,man,medium,"Chan, usually male"
+A5011023402,man,medium,"Napat, usually male"
+A5011366197,man,medium,"Xinyu, usually male"
+A5012158921,woman,medium,"Shiran, usually female"
+A5020574744,man,low,web check: not found
+A5018664735,man,medium,"Zichong, usually male"
+A5018905236,man,medium,"Dominique, usually male"
+A5019117777,man,medium,"Nwatchock, usually male"
+A5019147730,woman,low,"Xuan, weak female cue"
+A5019692937,man,medium,"Rui, usually male"
+A5019843106,woman,medium,"Siran, usually female"
+A5020040430,man,low,"Nicola, Italian male usage"
+A5020300866,man,medium,"Zhizheng, usually male"
+A5020347696,man,medium,"Shalutha, usually male"
+A5020635566,man,medium,"Amandeep, usually male"
+A5012226036,man,medium,"Jigé, usually male"
+A5020788346,woman,low,"Deniz, unisex name"
+A5020855689,man,medium,"Doo, usually male"
+A5021189022,man,low,web check: not found
+A5021537432,man,low,web check: not found
+A5022253936,man,medium,"Jiaming, usually male"
+A5022313348,man,low,web check: not found
+A5022499501,man,medium,"Shu-kun, usually male"
+A5022940528,man,low,web check: not found
+A5023136694,man,medium,"Jumyung, usually male"
+A5018272175,man,medium,"Zimu, usually male"
+A5017829201,man,medium,"Zehao, usually male"
+A5017780197,man,medium,"Han, usually male"
+A5017729205,man,medium,"Mengshuo, usually male"
+A5012351161,man,low,web check: not found
+A5012583779,woman,low,"Huanxi, weak female cue"
+A5012798405,man,medium,"Weiqi, usually male"
+A5012823429,man,low,web check: not found
+A5012864032,man,low,web check: not found
+A5013579962,woman,medium,"Ya Li, female-leaning"
+A5013700467,man,high,"Expanded name Francois, male"
+A5014213168,man,medium,"Wei, usually male"
+A5014406050,man,medium,"Dominique, usually male"
+A5014506291,man,medium,"Atar, usually male"
+A5014854102,woman,low,web check: not found
+A5015439827,woman,medium,"Maries, usually female"
+A5015539741,man,low,web check: not found
+A5015656536,man,high,Known researcher (Chris Brockett)
+A5015851029,man,medium,"Chitro, usually male"
+A5016158108,woman,medium,"Yaxi, usually female"
+A5016839838,woman,low,Xinrui often female
+A5017160506,woman,high,"Shanon, female name"
+A5017371862,woman,medium,Jing usually female
+A5045669688,man,medium,"Yiming, usually male"
+A5045807850,man,high,Known researcher (Lian Pin Koh)
+A5045838009,man,medium,"Guney, usually male"
+A5078517972,man,low,web check: not found
+A5075572935,man,medium,web check: alphaXiv profile uses he
+A5075623067,man,medium,"Valery, usually male"
+A5077039729,man,low,web check: not found
+A5077141193,man,low,web check: not found
+A5077637324,man,medium,"Yarden, usually male"
+A5077772086,man,high,Known researcher (Moran Feldman)
+A5077925851,man,low,web check: not found
+A5078139587,man,medium,"Llukman, usually male"
+A5078336864,man,medium,"Mingqi, usually male"
+A5078839123,woman,high,"Laurence, female name"
+A5074044543,woman,medium,"Corin, usually female"
+A5078903491,man,medium,"Yizhou, usually male"
+A5079178658,man,medium,"Aso, usually male"
+A5079361172,man,medium,"Jing-hao, usually male"
+A5079752568,woman,low,"Wan-lin, weak female cue"
+A5079766958,man,medium,"Dominique, usually male"
+A5079903241,man,low,web check: not found
+A5079975492,man,medium,"Gurkirt, usually male"
+A5079984193,man,low,web check: not found
+A5081312647,man,low,web check: not found
+A5074627818,man,medium,"Zhitong, usually male"
+A5073957096,man,medium,"Doan-nguyen, usually male"
+A5068322453,woman,medium,Wangmo is a female name
+A5071457448,woman,medium,"Qinying, usually female"
+A5068807179,man,medium,"Xing, usually male"
+A5069322376,man,medium,"Jaime, usually male"
+A5069440596,man,medium,"Rwiddhi, usually male"
+A5069450700,man,medium,"Afroze, usually male"
+A5069475690,man,medium,"Xing, usually male"
+A5069621751,man,medium,"Guirong, usually male"
+A5069637799,man,low,web check: not found
+A5069974113,woman,low,"Thanh, weak female cue"
+A5071312224,man,medium,"Marian, usually male"
+A5071904913,man,low,web check: not found
+A5073627609,man,medium,web check: EPFL record gives first name Jonathan
+A5072140984,man,low,web check: not found
+A5072207523,woman,high,"Camille, female name"
+A5000537627,woman,high,"Shannon, female name"
+A5072818273,man,medium,"Sai, usually male"
+A5072832839,man,medium,"Yitao, usually male"
+A5072928978,man,medium,"Arka, usually male"
+A5073141221,man,low,web check: not found
+A5073238000,woman,medium,"Lingdan, usually female"
+A5073323555,man,low,web check: not found
+A5081545497,man,medium,"Chenrui, usually male"
+A5082371920,man,low,web check: not found
+A5082584770,man,low,web check: not found
+A5090386824,man,medium,"Jun, usually male"
+A5088279346,woman,high,"web check: ZHAW news uses sie, Co-Projektleiterin"
+A5088364036,woman,low,"Expanded name Xiyue, female-leaning"
+A5088739065,man,low,web check: not found
+A5089075181,man,medium,web check: EPFL thesis gives first name Torsten
+A5089103837,man,medium,"Turcan, usually male"
+A5089247577,man,medium,"Yuang, usually male"
+A5089356714,woman,low,"Siew Yeung, weak female cue"
+A5090171111,man,medium,"See-kiong, usually male"
+A5090327752,man,low,"Camille Gontier, likely male"
+A5090476505,man,medium,"Deran, usually male"
+A5082786902,man,medium,"Dominique, usually male"
+A5090902802,woman,low,"Wan-yen, weak female cue"
+A5091621913,man,high,"Expanded name Nate, male"
+A5091946660,woman,high,"Camille, female name"
+A5092018486,woman,medium,"Qian, usually female"
+A5092031344,man,medium,"Nikita, usually male"
+A5092031784,woman,medium,"Qian, usually female"
+A5092070365,woman,medium,Persian Shiva is female
+A5092197015,woman,medium,"Qian, usually female"
+A5092550444,man,medium,"Sathyanarayanan, usually male"
+A5087680636,woman,low,"Yun, weak female cue"
+A5087613962,woman,low,"Cui, weak female cue"
+A5087609106,man,high,Reversed: given name Alain
+A5087596938,man,medium,web check: EPFL thesis gives first name Guillaume
+A5082959193,man,low,web check: not found
+A5083031257,woman,low,"Min, weak female cue"
+A5083509550,man,low,"Nicola, ambiguous in Switzerland"
+A5083523986,man,medium,"En-jui, usually male"
+A5083907422,man,medium,"Duzhen, usually male"
+A5084140426,man,medium,web check: EPFL record gives first name Odilon
+A5084470352,man,low,web check: not found
+A5084543857,woman,high,"Camille, female name"
+A5084868306,man,medium,"Chunwei, usually male"
+A5085267838,man,medium,"Vivien, usually male"
+A5085355438,woman,high,"Kim, female name"
+A5085886793,man,low,"Shun De, male-leaning"
+A5086600391,man,medium,"Xiang, usually male"
+A5086881096,man,medium,"Shunchang, usually male"
+A5086896755,man,medium,"Neeme, usually male"
+A5087311513,man,medium,"Almond, usually male"
+A5087481156,man,medium,"Rava, usually male"
+A5087506923,man,medium,"Ping-keng, usually male"
+A5087593472,man,low,web check: not found
+A5068475055,woman,low,web check: not found
+A5068152351,man,medium,"Yixuan, usually male"
+A5046294670,woman,low,"Expanded name Chaissy, weak cue"
+A5054413897,woman,low,"Xilin, weak female cue"
+A5052431628,woman,medium,Nguyet is a female name
+A5052673249,woman,low,"Sunny, weak female cue"
+A5053005249,man,medium,"Yu-tao, usually male"
+A5053190674,man,medium,"Ike, usually male"
+A5053485585,woman,low,"Huixuan, weak female cue"
+A5053600055,man,medium,"Sungwon, usually male"
+A5053778490,man,medium,web check: arXiv record gives first name Michael
+A5054168499,woman,medium,"Ruanda, usually female"
+A5054262111,man,medium,"Changan, usually male"
+A5054947092,man,low,web check: not found
+A5051159397,man,high,web check: ESMO biography uses he
+A5055133135,woman,medium,"Jesutofunmi, usually female"
+A5055471930,woman,medium,Known researcher (Mozhi Zhang)
+A5055613284,man,medium,"Xiang, usually male"
+A5055734248,man,high,Known researcher (Chris Quirk)
+A5055836361,woman,low,"Ruyi, weak female cue"
+A5055863366,man,low,web check: not found
+A5056158839,man,medium,"Dominique, usually male"
+A5056691992,man,medium,"Zhenxin, usually male"
+A5056859765,man,medium,"Guan, usually male"
+A5051235839,man,medium,"Dominique, usually male"
+A5051127683,woman,high,"Kiran, female name"
+A5067914450,man,medium,"Vignayanandam, usually male"
+A5047577595,man,high,web check: PSI biography uses he
+A5046333121,man,low,web check: not found
+A5046446215,woman,low,"Yun, weak female cue"
+A5046685892,woman,low,web check: not found
+A5046702571,man,low,web check: not found
+A5046740811,woman,high,"Manel, female name"
+A5046747835,man,high,web check: Apache log4j contributor page uses his
+A5047153783,woman,low,web check: not found
+A5047494474,man,medium,"Qunzhi, usually male"
+A5047530483,woman,low,"Yan, weak female cue"
+A5047872044,man,medium,"Sangxia, usually male"
+A5050921878,man,low,web check: not found
+A5047926493,man,low,web check: not found
+A5048020450,man,low,web check: not found
+A5048256187,man,medium,"Zhenting, usually male"
+A5048427352,woman,medium,Known researcher (Kari De Pryck)
+A5049020588,man,medium,web check: dblp gives first name Antonio
+A5049797097,man,low,web check: not found
+A5049819096,man,medium,web check: CERN papers give first name Giovanni
+A5050161084,man,low,web check: not found
+A5050672320,man,medium,"Harsha, usually male"
+A5056909108,woman,low,"Menghua, weak female cue"
+A5056915803,woman,low,"Shiqi, weak female cue"
+A5057117277,man,low,"Marian, ambiguous name"
+A5065536791,man,low,Reversed name Ji-wen Li
+A5063856911,man,medium,"Weizhe, usually male"
+A5064094487,man,medium,"Yeyao, usually male"
+A5064276377,man,medium,"Alexis, usually male"
+A5064840644,woman,low,"Shuyi, weak female cue"
+A5064934376,man,high,web check: EPFL news article uses his
+A5065243074,woman,medium,"Cary Oberije, female"
+A5065315239,man,low,web check: not found
+A5065394244,man,medium,"Bo-lun, usually male"
+A5065511496,man,medium,"Yifan, usually male"
+A5065756853,man,medium,"Tianlin, usually male"
+A5057745737,man,medium,"Yifan, usually male"
+A5066504412,woman,low,Likely Irene de Zarzà
+A5066580181,man,low,web check: not found
+A5066672865,man,low,web check: not found
+A5066958860,man,medium,"Sizhen, usually male"
+A5066987043,man,low,web check: not found
+A5067092059,man,low,web check: not found
+A5067120042,woman,medium,"Samin, usually female"
+A5067460131,woman,low,"Yurong, weak female cue"
+A5067467814,man,medium,"Aoming, usually male"
+A5063622705,man,medium,"Zihan, usually male"
+A5063266187,woman,low,"Jia Xi, weak female cue"
+A5062687402,man,medium,"Wenhai, usually male"
+A5062587073,man,medium,"Sudong, usually male"
+A5057997377,woman,low,"Zilin, weak female cue"
+A5058346063,man,medium,"Soham, usually male"
+A5058750367,man,medium,"Dongge, usually male"
+A5058982463,man,low,web check: not found
+A5059224470,man,medium,"Alaa, usually male"
+A5059385639,man,low,web check: not found
+A5059434130,man,medium,"Yi-lun, usually male"
+A5059502800,man,medium,web check: KAUST speaker page gives first name Rolf
+A5059503349,man,medium,"Tahsin, usually male"
+A5059522548,man,medium,"Yifan, usually male"
+A5059653646,man,medium,"Suhang, usually male"
+A5059764362,woman,low,"Yunuo, weak female cue"
+A5060440105,man,medium,"Terry, usually male"
+A5060449959,man,high,web check: EPFL thesis defense notice uses Monsieur
+A5061615741,woman,low,"Guimin, weak female cue"
+A5061689817,man,medium,"Yihang, usually male"
+A5061838233,man,medium,"Rushan, usually male"
+A5061996212,woman,medium,web check: CV gives first name Maria
+A5062002943,man,high,web check: ZHdK blog interview uses him
+A5164184786,man,medium,"Yafeng, usually male"

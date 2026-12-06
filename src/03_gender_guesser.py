@@ -5,6 +5,10 @@ Adds a gender column (woman, man, unknown) to both authors.csv files.
        A label is kept only if both agree.
     2. Claude's check of every name (data/manual/llm_gender.csv) fills in unknowns and corrects
        names that depend on the full name (e.g. Andrea + Italian surname -> man).
+    3. Claude's forced best guess (data/manual/llm_gender_forced.csv) fills every Swiss author
+       that is still unknown, so the main analysis has no unknowns. These are marked with
+       gender_forced = True, and gender_with_unknowns keeps the label from before, for the
+       robustness checks.
 Also writes gender_labels.csv with every source's answer, for the accuracy check in v2.
 """
 
@@ -18,6 +22,7 @@ from global_gender_predictor import GlobalGenderPredictor
 RAW_DIR = Path("data/raw/2000-2025")
 OUT_DIR = Path("data/processed")
 LLM_FILE = Path("data/manual/llm_gender.csv")
+FORCED_FILE = Path("data/manual/llm_gender_forced.csv")
 
 MIN_PROB = 0.9  # WGND answers below this count as "no answer"
 
@@ -107,20 +112,45 @@ def final(row):
     # Claude used the full name, or the dictionaries had no answer -> Claude's label
     if row["llm_basis"] == "full name" or row["dictionaries"] == "unknown":
         return row["llm"]
+    # Claude was unsure but both dictionaries agree -> keep the dictionaries' answer
+    if row["llm"] == "unknown":
+        return row["dictionaries"]
     # both have an answer: keep it if they agree, otherwise unknown
     return row["dictionaries"] if row["llm"] == row["dictionaries"] else "unknown"
 
 
-labels["gender"] = labels.apply(final, axis=1)
+labels["gender_with_unknowns"] = labels.apply(final, axis=1)
+
+
+# ---- 4. Claude's forced guess for everyone still unknown ----
+
+if FORCED_FILE.exists():
+    forced = pd.read_csv(FORCED_FILE).drop_duplicates("author_id").set_index("author_id")
+    bad = forced[~forced["forced_gender"].isin(["woman", "man"])]
+    if len(bad):
+        raise ValueError(f"{len(bad)} rows in {FORCED_FILE} are not 'woman' or 'man':\n{bad.head()}")
+    labels["forced"] = labels["author_id"].map(forced["forced_gender"])
+    labels["forced_confidence"] = labels["author_id"].map(forced["confidence"])
+else:
+    print(f"{FORCED_FILE} not found: unknowns stay unknown\n")
+    labels["forced"] = None
+    labels["forced_confidence"] = None
+
+still_unknown = labels["gender_with_unknowns"] == "unknown"
+labels["gender_forced"] = still_unknown & labels["forced"].notna()
+labels["gender"] = labels["gender_with_unknowns"].where(~labels["gender_forced"], labels["forced"])
 labels.to_csv(OUT_DIR / "gender_labels.csv", index=False)
 
 
-# ---- 4. write gender into both authors.csv files, right after name ----
+# ---- 5. write gender into both authors.csv files, right after name ----
 
-gender_of = labels.set_index("author_id")["gender"]
+columns = ["gender", "gender_with_unknowns", "gender_forced", "forced_confidence"]
+info = labels.set_index("author_id")[columns]
 for folder in [OUT_DIR, OUT_DIR / "with_non_swiss"]:
-    df = pd.read_csv(folder / "authors.csv").drop(columns="gender", errors="ignore")
-    df.insert(2, "gender", df["author_id"].map(gender_of))
+    df = pd.read_csv(folder / "authors.csv").drop(columns=columns, errors="ignore")
+    df.insert(2, "gender", df["author_id"].map(info["gender"]))
+    for col in columns[1:]:  # extra columns go at the end, so other scripts are not affected
+        df[col] = df["author_id"].map(info[col])
     df.to_csv(folder / "authors.csv", index=False)
 
 
@@ -130,6 +160,11 @@ swiss = labels[labels["author_id"].isin(pd.read_csv(OUT_DIR / "authors.csv")["au
 print(f"Swiss authors: {len(swiss)}\n")
 print("dictionaries only:")
 print(swiss["dictionaries"].value_counts(normalize=True).round(3).to_string(), "\n")
-print("final (with Claude's check):")
+print("with Claude's check, before forced guesses:")
+print(swiss["gender_with_unknowns"].value_counts().to_string(), "\n")
+print("final (with forced guesses):")
 print(swiss["gender"].value_counts().to_string())
 print(swiss["gender"].value_counts(normalize=True).round(3).to_string())
+print(f"\nforced guesses: {swiss['gender_forced'].sum()} "
+      f"({swiss['gender_forced'].mean():.1%} of Swiss authors)")
+print(swiss.loc[swiss["gender_forced"], "forced_confidence"].value_counts().to_string())
