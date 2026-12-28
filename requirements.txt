@@ -9,3 +9,4 @@ powerlaw
 statsmodels
 python-igraph
 matplotlib
+ipykernel
