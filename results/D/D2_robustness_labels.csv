@@ -1,0 +1,4 @@
+labels,women,men,unknown,spread of share of women,"shuffles, mean",p
+main (all labels),1742,6083,0,0.0712479082872294,0.03414476507207648,< 0.001
+forced guesses left out,1535,5566,724,0.07226507461329329,0.03557181600822242,< 0.001
+low-confidence guesses left out,1626,6006,193,0.07463728624372055,0.03413206550698452,< 0.001

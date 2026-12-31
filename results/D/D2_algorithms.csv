@@ -1,0 +1,4 @@
+algorithm,runs,communities (best run),communities (min-max),Q (best run),Q (lowest run)
+Louvain,20,56,54-61,0.8783309107896394,0.8753907608082674
+label propagation,20,937,930-974,0.7233776338283839,0.700587897456924
+leading eigenvector (solver seed 43),1,315,315,0.7673605451439521,

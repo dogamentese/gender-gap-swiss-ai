@@ -1,0 +1,4 @@
+network,giant component,communities,Q,Q above copies,p,NMI with main
+main (Step 1),7825,56,0.8783309107896394,0.5291463022287928,< 0.01,1.0
+weighted links (n_papers),7825,64,0.9001740597583548,,no test,0.8120021986809216
+non-Swiss co-authors included,21284,85,0.9104837722482391,0.6381441760713167,< 0.1,

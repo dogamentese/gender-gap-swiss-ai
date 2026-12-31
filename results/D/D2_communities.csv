@@ -1,0 +1,40 @@
+community,members,women,share of women,top institution,its share,top topic,its share of papers
+0,459,109,0.2374727668845316,Idiap Research Institute,0.35947712418300654,Speech Recognition and Synthesis,0.5127020785219399
+2,406,57,0.14039408866995073,ETH Zurich,0.5591133004926109,Reinforcement Learning in Robotics,0.22524752475247525
+14,367,107,0.29155313351498635,University of Zurich,0.5994550408719346,Natural Language Processing Techniques,0.48586118251928023
+6,316,77,0.24367088607594936,ETH Zurich,0.7246835443037974,Topic Modeling,0.2893481717011129
+47,315,72,0.22857142857142856,École Polytechnique Fédérale de Lausanne,0.7492063492063492,Topic Modeling,0.18135376756066413
+7,287,73,0.25435540069686413,École Polytechnique Fédérale de Lausanne,0.41114982578397213,Advanced Graph Neural Networks,0.1557632398753894
+41,284,58,0.20422535211267606,École Polytechnique Fédérale de Lausanne,0.25704225352112675,Semantic Web and Ontologies,0.33507853403141363
+17,283,32,0.11307420494699646,ETH Zurich,0.36042402826855124,Stochastic Gradient Optimization Techniques,0.15633074935400518
+18,272,59,0.21691176470588236,École Polytechnique Fédérale de Lausanne,0.39338235294117646,Privacy-Preserving Technologies in Data,0.35281837160751567
+54,252,39,0.15476190476190477,ETH Zurich,0.6071428571428571,Domain Adaptation and Few-Shot Learning,0.43026706231454004
+40,247,63,0.2550607287449393,University of Applied Sciences and Arts of Southern Switzerland,0.30364372469635625,Bayesian Modeling and Causal Inference,0.29260935143288086
+11,247,94,0.3805668016194332,University of Geneva,0.4574898785425101,Natural Language Processing Techniques,0.491186839012926
+34,237,80,0.33755274261603374,University of Bern,0.26582278481012656,AI in cancer detection,0.6437908496732027
+9,214,36,0.16822429906542055,ETH Zurich,0.2850467289719626,Metaheuristic Optimization Algorithms Research,0.1597051597051597
+10,192,35,0.18229166666666666,ETH Zurich,0.5260416666666666,Stochastic Gradient Optimization Techniques,0.1322314049586777
+36,172,50,0.29069767441860467,University of Geneva,0.5581395348837209,Privacy-Preserving Technologies in Data,0.09398496240601503
+1,171,16,0.0935672514619883,École Polytechnique Fédérale de Lausanne,0.38596491228070173,Evolutionary Algorithms and Applications,0.29515418502202645
+33,169,18,0.10650887573964497,ETH Zurich,0.6982248520710059,Reinforcement Learning in Robotics,0.5829596412556054
+13,164,43,0.2621951219512195,FHNW University of Applied Sciences and Arts Northwestern Switzerland,0.6890243902439024,Semantic Web and Ontologies,0.13366336633663367
+37,163,23,0.1411042944785276,ETH Zurich,0.4294478527607362,AI in cancer detection,0.13909774436090225
+29,162,27,0.16666666666666666,ETH Zurich,0.7160493827160493,Metaheuristic Optimization Algorithms Research,0.21370967741935484
+22,159,37,0.23270440251572327,HES-SO University of Applied Sciences and Arts Western Switzerland,0.3081761006289308,Multi-Agent Systems and Negotiation,0.24203821656050956
+8,155,23,0.14838709677419354,ETH Zurich,0.45161290322580644,Neural Networks and Reservoir Computing,0.16549295774647887
+4,146,48,0.3287671232876712,ETH Zurich,0.23972602739726026,Ethics and Social Impacts of AI,0.3870967741935484
+53,137,40,0.291970802919708,ETH Zurich,0.7956204379562044,Seismology and Earthquake Studies,0.8190954773869347
+43,134,33,0.2462686567164179,École Polytechnique Fédérale de Lausanne,0.40298507462686567,Intelligent Tutoring Systems and Adaptive Learning,0.3181818181818182
+12,124,39,0.31451612903225806,SIB Swiss Institute of Bioinformatics,0.4274193548387097,Semantic Web and Ontologies,0.660377358490566
+35,123,39,0.3170731707317073,University of Zurich,0.5609756097560976,Semantic Web and Ontologies,0.3672566371681416
+38,117,30,0.2564102564102564,University of Bern,0.2905982905982906,"Logic, Reasoning, and Knowledge",0.3127035830618892
+31,105,22,0.20952380952380953,ETH Zurich,0.3047619047619048,Semantic Web and Ontologies,0.21341463414634146
+52,104,26,0.25,ETH Zurich,0.4807692307692308,Emotion and Mood Recognition,0.20754716981132076
+5,102,17,0.16666666666666666,École Polytechnique Fédérale de Lausanne,0.5392156862745098,Neural Networks and Applications,0.31788079470198677
+24,92,25,0.2717391304347826,F. Hoffmann-La Roche AG,0.5108695652173914,AI in cancer detection,0.7777777777777778
+25,86,12,0.13953488372093023,University of St.Gallen,0.32558139534883723,Bayesian Modeling and Causal Inference,0.16666666666666666
+21,84,17,0.20238095238095238,École Polytechnique Fédérale de Lausanne,0.5357142857142857,Domain Adaptation and Few-Shot Learning,0.29012345679012347
+44,73,11,0.1506849315068493,ETH Zurich,0.9041095890410958,Adversarial Robustness in Machine Learning,0.32727272727272727
+39,63,11,0.1746031746031746,University of Zurich,0.9047619047619048,Privacy-Preserving Technologies in Data,0.49382716049382713
+32,60,8,0.13333333333333333,ETH Zurich,0.5,Target Tracking and Data Fusion in Sensor Networks,0.3333333333333333
+46,56,7,0.125,École Polytechnique Fédérale de Lausanne,0.9285714285714286,Privacy-Preserving Technologies in Data,0.5384615384615384

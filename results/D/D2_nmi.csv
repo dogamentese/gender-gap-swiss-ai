@@ -1,0 +1,4 @@
+a,b,NMI
+louvain,label propagation,0.7179664549147684
+louvain,leading eigenvector,0.6684013433943445
+label propagation,leading eigenvector,0.7219796295192771
